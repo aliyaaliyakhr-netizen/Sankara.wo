@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <title>Tailsimple Wedding Organizer</title>
+  </head>
+
+  <body>
+
+   <!--HEADER-->
+   <header class="bg-gray-600 sticky top-0 z-50">
+    <nav class="text-white w-11/12 md:container mx-auto py-4 flex justify-between items-center">
+        <a class="text-3xl font-bold cursor-pointer">Sankara Wedding Organizer</a>
+
+        <ul class="hidden md:flex space-x-8">
+            <li><a href="#services" class="hover:text-gray-300">Layanan</a></li>
+            <li><a href="#portofolio" class="hover:text-gray-300">Portofolio</a></li>
+            <li><a href="#about" class="hover:text-gray-300">Tentang</a></li>
+            <li>
+              <a href="#" class="border-2 border-gray-300 py-2 px-4 rounded-xl hover:bg-gray-500 hover:border-gray-500">
+                Konsultasi
+              </a>
+            </li>
+        </ul>
+
+        <button class="hamburger-menu text-2xl md:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+   </header>
+
+<!--hero-->
+<section class="relative h-screen bg-cover bg-center" 
+         style="background-image: url('bg\ wo.jpeg');">
+    <div class="absolute inset-0 bg-gray bg-opacity-60"></div>
+    <div class="container mx-auto text-center text-white h-full flex items-center relative z-10">
+        <div class="mx-auto w-3/4 md:w-2/4">
+            <h3 class="text-4xl text-white-900 font-bold text-center">SETIAP MOMEN BAHAGIA, KAMI RANGKAI DENGAN SEMPURNA</h3>
+            <p class="text-white-500 font-bold mb-5">#SankaraVowToLove</p>
+            <a href="#portofolio" class="bg-gray-300 text-white py-2 px-5 rounded-xl hover:bg-gray-700">
+                Lihat Portofolio
+            </a>
+        </div>
+    </div>
+</section>
+
+<!--LAYANAN-->
+<section id="services" class="bg-gray-100 py-20">
+    <div class="md:w-11/12 container mx-auto">
+        <h3 class="text-5xl font-bold text-center mb-5">Layanan Kami</h3>
+        <p class="text-gray-500 text-center mb-10">
+          Kami menyediakan layanan lengkap untuk pernikahan Anda.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl shadow">
+                <img src="pt2.jpeg" class="w-28 h-28 object-cover rounded-lg" />
+                <div>
+                    <h4 class="text-2xl font-bold mb-3">Wedding Planner</h4>
+                    <p class="text-gray-500 mb-4">Jasa perencanaan pernikahan dari konsep, venue, MUA, hingga detail penting lainnya.</p>
+                    <a href="#" class="hover:text-gray-400">Selengkapnya</a>
+                </div>
+            </div>
+
+            <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl shadow">
+                <img src="pt4.jpeg" class="w-28 h-28 object-cover rounded-lg" />
+                <div>
+                    <h4 class="text-2xl font-bold mb-3">Wedding Organizer</h4>
+                    <p class="text-gray-500 mb-4">Mengatur jalannya acara pada hari H, mulai dari akad hingga resepsi.</p>
+                    <a href="#" class="hover:text-gray-400">Selengkapnya</a>
+                </div>
+            </div>
+
+            <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl shadow">
+                <img src="pt3.jpeg" class="w-28 h-28 object-cover rounded-lg" />
+                <div>
+                    <h4 class="text-2xl font-bold mb-3">Wedding Content Creator</h4>
+                    <p class="text-gray-500 mb-4">Dokumentasi BTS (behind the scene) tanpa mengganggu kinerja fotografer.</p>
+                    <a href="#" class="hover:text-gray-400">Selengkapnya</a>
+                </div>
+            </div>
+
+            <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl shadow">
+                <img src="pt1.jpeg" class="w-28 h-28 object-cover rounded-lg" />
+                <div>
+                    <h4 class="text-2xl font-bold mb-3">MC & Photographer & Videographer</h4>
+                    <p class="text-gray-500 mb-4">
+                      MC profesional yang memandu acara dengan hangat dan rapi. Foto dan video dibuat dengan kualitas terbaik, cinematic, dan penuh cerita.
+                    </p>
+                    <a href="#" class="hover:text-gray-400">Selengkapnya</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--PORTOFOLIO-->
+<section id="portofolio" class="py-20 bg-white">
+    <h3 class="text-5xl font-bold text-center mb-5">Portofolio</h3>
+    <p class="text-gray-500 text-center mb-10">
+      Hasil karya terbaik yang sudah kami bantu wujudkan.
+    </p>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 w-11/12 md:container mx-auto gap-6">
+
+        <div class="shadow-lg">
+            <img src="c&d.jpeg" class="w-full h-48 object-cover rounded-t" />
+            <div class="py-3 px-5 text-center font-bold">Wedding C & D</div>
+        </div>
+
+        <div class="shadow-lg">
+            <img src="d&n.jpeg" class="w-full h-48 object-cover rounded-t" />
+            <div class="py-3 px-5 text-center font-bold">Wedding D & N</div>
+        </div>
+
+        <div class="shadow-lg">
+            <img src="n&l.jpeg" class="w-full h-48 object-cover rounded-t" />
+            <div class="py-3 px-5 text-center font-bold">Wedding N & L</div>
+        </div>
+
+        <div class="shadow-lg">
+            <img src="r&v.jpeg" class="w-full h-48 object-cover rounded-t" />
+            <div class="py-3 px-5 text-center font-bold">Wedding R & V</div>
+        </div>
+
+    </div>
+</section>
+
+<!--ABOUT-->
+<section id="about" class="w-11/12 md:container mx-auto py-20">
+    <div class="flex flex-col md:flex-row md:space-x-10 items-start">
+
+       <img src="ALL MEMBER.jpeg" class="w-full md:w-1/4 rounded-xl"/>
+
+       <div class="mt-6 md:mt-0">
+        <h3 class="text-5xl font-bold mb-5">Tentang Kami</h3>
+
+        <p class="mb-5">
+          Sankara Wedding Organizer adalah tim profesional dengan pengalaman bertahun-tahun dalam mengelola berbagai konsep pernikahan.
+        </p>
+
+        <p class="mb-5 pb-5 border-b border-gray-300">
+          Kami bekerja dengan detail, kreativitas, dan sepenuh hati demi menciptakan momen terbaik dalam hidup Anda.
+        </p>
+
+        <ul class="flex space-x-5 text-xl">
+          <li><i class="fa-brands fa-tiktok"></i></li>
+          <li><i class="fa-brands fa-instagram"></i></li>
+          <li><i class="fa-brands fa-twitter"></i></li>
+          <li><i class="fa-brands fa-youtube"></i></li>
+        </ul>
+       </div>
+    </div>
+</section>
+
+<!--FOOTER-->
+<footer class="py-5 text-center font-bold bg-gray-100">
+    &copy; 2025 Sankara Wedding Organizer
+</footer>
+
+</body>
+</html>
